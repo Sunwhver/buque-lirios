@@ -174,3 +174,9 @@
 ```bash
 git clone [https://github.com/Sunwhver/buque-lirios.git](https://github.com/Sunwhver/buque-lirios.git)
 cd buque-lirios
+```
+
+<p align="center">
+  <strong>⋆.˚✮ Feito por Diana Zamprogna ✮˚.⋆</strong><br />
+  <sub>Obrigada por ler até aqui!</sub>
+</p>
