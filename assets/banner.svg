@@ -1,0 +1,30 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0618" />
+      <stop offset="50%" stop-color="#190B2E" />
+      <stop offset="100%" stop-color="#0B0614" />
+    </linearGradient>
+    <linearGradient id="accent" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="50%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D0618" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="280" rx="20" fill="url(#bg)" />
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="18.5" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2" />
+  <ellipse cx="600" cy="140" rx="460" ry="120" fill="url(#glow)" />
+  <circle cx="140" cy="65" r="2.5" fill="#F9A8D4" opacity="0.85" />
+  <circle cx="220" cy="215" r="2" fill="#C084FC" opacity="0.8" />
+  <circle cx="990" cy="70" r="2.5" fill="#F472B6" opacity="0.85" />
+  <circle cx="1065" cy="200" r="3" fill="#E9D5FF" opacity="0.75" />
+  <rect x="470" y="42" width="260" height="30" rx="15" fill="#24103D" stroke="#F472B6" stroke-opacity="0.5" />
+  <text x="600" y="61" text-anchor="middle" fill="#F9A8D4" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">✦ THREE.JS &amp; POINT CLOUD 3D ✦</text>
+  <text x="600" y="138" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, system-ui, sans-serif" font-size="48" font-weight="800" letter-spacing="1">Procedural Lily Bouquet</text>
+  <text x="600" y="178" text-anchor="middle" fill="#E2D4F8" font-family="Segoe UI, system-ui, sans-serif" font-size="18">Buquê de lírios 3D gerado matematicamente com shaders GLSL e temas ao vivo</text>
+  <text x="600" y="222" text-anchor="middle" fill="#C084FC" font-family="Segoe UI, system-ui, sans-serif" font-size="14" letter-spacing="2">WebGL  •  Nuvem de Pontos  •  OrbitControls  •  Arte Generativa</text>
+</svg>
